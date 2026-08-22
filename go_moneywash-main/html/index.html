@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title data-i18n="title">Lavado de Dinero</title>
+</head>
+<body>
+    <div id="container">
+
+        <div class="header">
+            <div class="header-icon">💸</div>
+            <h1 class="title" data-i18n="title">Lavado de Dinero</h1>
+            <div class="divider"></div>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <p class="label" data-i18n="level">Nivel</p>
+                <p class="value" id="level">1</p>
+            </div>
+            <div class="stat">
+                <p class="label" data-i18n="experience">Experiencia</p>
+                <p class="value">
+                    <span id="xp">0</span>
+                    <span class="muted"> / <span id="nextxp">50000</span></span>
+                </p>
+            </div>
+        </div>
+
+        <div class="progress-section">
+            <div class="progress-header">
+                <span class="progress-label" data-i18n="progress">Progreso al siguiente nivel</span>
+                <span id="percent">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+        </div>
+
+        <div class="input-wrapper">
+            <label for="cantidad" data-i18n="amountLabel">Cantidad a lavar ($)</label>
+            <input id="cantidad" type="number" data-i18n-placeholder="amountPlaceholder" placeholder="2500 - 100000" min="1">
+        </div>
+
+        <div id="toast"></div>
+
+        <div class="buttons">
+            <button id="lavar" data-i18n="wash">Lavar Dinero</button>
+            <button id="cerrar" data-i18n="close">Cerrar</button>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
