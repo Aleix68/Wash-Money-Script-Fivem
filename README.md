@@ -32,7 +32,7 @@ The more money a player launders, **the higher their level becomes**, and **the 
 - ox_target  
 - ox_lib  
 - oxmysql
-- 
+  
 # 📈 Level System
 
 | Level | Commission | Required XP |
