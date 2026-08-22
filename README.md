@@ -64,4 +64,3 @@ Config.NPC = {
    - Final clean money  
    - XP gained  
    - Updated level 
-- **A full documentation section**  
