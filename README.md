@@ -61,10 +61,7 @@ Config.NPC = {
 1. The player interacts with the NPC.  
 2. They enter the amount of black money they want to launder.  
 3. The script calculates:
-   - Commission based on level  
    - Final clean money  
    - XP gained  
    - Updated level 
 - **A full documentation section**  
-
-¿Quieres una versión aún más profesional con screenshots y badges?
